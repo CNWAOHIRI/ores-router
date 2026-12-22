@@ -1,5 +1,11 @@
 # Ores Tech · Router
 
+<!-- ores-discovery-v1 -->
+Ores Tech · Compare LLM costs and select a model under budget and latency constraints
+
+**Access** · Node.js module · [Agent instructions](SKILL.md) · [Ores Tech service catalog](https://github.com/CNWAOHIRI/ores-agent-pilot/blob/main/catalog.json)
+
+
 Select a model using supplied price, quality, latency and budget constraints. No inference is performed.
 
 ## Local tests
