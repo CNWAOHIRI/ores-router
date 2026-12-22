@@ -1,0 +1,13 @@
+{
+  "name": "ores-router",
+  "author": "Ores Tech",
+  "description": "Select a model using supplied price, quality, latency and budget constraints. No inference is performed.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./router/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
